@@ -11,6 +11,8 @@ draft: false
 
 ## 17 November 2026 — concept development
 
+**Proposal V3:** Read the [complete English proposal — Landscape Within the Mouth](/CostOfSmile/process/2026-11-17-proposal-v3-wet-dry-orthodontic-landscape/), published on 22 November 2026 and filed alongside this period of concept development. The earlier V1 and V2 proposals remain available as separate historical records.
+
 The [10 November Orthodontic Strata proposal](/CostOfSmile/process/2026-11-10-orthodontic-strata/) brought together retired aligners as geological layers, packaging as a dry surface and mouthwash as a pool. Today this material vocabulary developed through three decisions:
 
 1. Place two landscapes side by side: stained clear aligners with mouthwash on the left, and stained aligners with white toothpaste rake marks on the right.
