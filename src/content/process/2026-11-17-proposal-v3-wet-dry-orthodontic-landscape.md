@@ -10,6 +10,10 @@ draft: false
 ---
 
 <aside class="notice">
+<strong>Latest update — 11 December 2026.</strong> The proposal now includes the GT exhibition setup, questionnaire answers and installation drawings. <a href="/CostOfSmile/process/2026-12-11-exhibition-setup-update/">Read the update and download the latest Proposal and Q8 PDF.</a> The text below preserves the earlier concept-stage version.
+</aside>
+
+<aside class="notice">
 <strong>Version and dates.</strong> Proposal V3 — full English translation of the author's edited Chinese proposal. Filed under <strong>17 November 2026</strong> to connect it to that period of concept development; <strong>published to the website on 22 November 2026</strong>. The timeline date is not a submission date. No submission to the supervisor is recorded here.
 </aside>
 
