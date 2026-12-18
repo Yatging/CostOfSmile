@@ -5,16 +5,16 @@ date: 2026-11-17
 category: Artwork
 creator: "Sean Synnuck"
 year: "2023"
-external_url: https://2023.rca.ac.uk/students/sean-synnuck/
+external_url: https://www.seansynnuck.com/copy-of-13
 tags: [beauty standards, peer pressure, body as project, orthodontics]
 draft: false
 ---
 
-> **Research status:** Verified reference; this is an artwork/design precedent, not documentation of a completed Cost of Smile prototype. **Visual sources:** [View original artwork images and source documentation](https://2023.rca.ac.uk/students/sean-synnuck/). Images remain at their original credited source rather than being copied into this archive.
+> **Research status:** Verified reference; this is an artwork/design precedent, not documentation of a completed Cost of Smile prototype. **Visual sources:** [View original artwork images and source documentation](https://www.seansynnuck.com/copy-of-13). Images remain at their original credited source rather than being copied into this archive.
 
 ## Work / context — 作品与背景
 
-The Royal College of Art's 2023 graduate page presents Synnuck's *Monument to a Perfect Smile*, a chipped and slumped anthropomorphic tooth made with Jesmonite and puff binder. It also lists *Not even by the skin of my teeth*, an extracted-tooth figure alongside banana peels, and *Get your teeth into it*. In his statement Synnuck discusses idealised bodily images, social power, self-regulation, platform-mediated visibility and the ways people come to monitor and reshape themselves.
+Synnuck’s own project page documents *Monument to a perfect smile* (2023) in two photographs. In the sculpture I see a tooth that appears to slump under the weight of its title. The artist also explores dental imagery in [*Get your teeth into it*](https://www.seansynnuck.com/11).
 
 ## What can inform Cost of Smile? — 与本项目的联系
 
@@ -26,11 +26,11 @@ For a research comparison, place an uncoloured, numbered aligner beside a delibe
 
 ## Distinction / limits — 需要避免的误读
 
-The RCA statement explores a broad set of bodily and digital pressures, **not evidence that all orthodontic patients experience peer pressure**. Avoid imposing a single explanation on the artist's practice or on your own medical choice.
+I read the sculpture through my own experience of orthodontic treatment. Its title alone cannot tell us why other people choose treatment or how they experience pressure about their appearance.
 
 ## References (APA-style)
 
-Royal College of Art. (2023). *Sean Synnuck* [RCA2023 graduate exhibition profile, artist statement and artwork photographs]. https://2023.rca.ac.uk/students/sean-synnuck/
+Synnuck, S. (2023). [*Monument to a perfect smile*](https://www.seansynnuck.com/copy-of-13) [Sculpture].
 
 ## Connected project directions
 

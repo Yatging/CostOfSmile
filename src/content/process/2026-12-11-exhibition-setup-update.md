@@ -1,6 +1,6 @@
 ---
 title: "Proposal V3 — Exhibition Setup Update"
-summary: "Updated proposal and GT exhibition setup: wet/dry landscapes, a separate brushing sample, and provisional dimensions to suit the school's long table. Download the proposal and two-page Q8 sketch."
+summary: "Archived planning study from 11 December with wet/dry landscapes, a separate brushing sample, and provisional dimensions to suit the school's long table. Download the proposal and two-page Q8 sketch."
 date: 2026-12-11
 type: Documentation
 stage: Exhibition planning / awaiting supervisor confirmation
@@ -9,13 +9,17 @@ featured: true
 draft: false
 ---
 
-The latest *Cost of Smile* proposal now includes the proposed GT exhibition arrangement, draft questionnaire answers (Q3–Q7), and a two-page installation setup sketch (Q8).
+<aside class="notice">
+<strong>Archived layout.</strong> The <a href="/CostOfSmile/process/2026-12-18-landscape-review/">18 December proposal and meeting record</a> show the current arrangement. Visitors now brush the mountains directly. The separate sample in the earlier files below belongs to the 11 December study.
+</aside>
+
+The 11 December draft of *Cost of Smile* includes the proposed GT exhibition arrangement, draft questionnaire answers (Q3–Q7), and a two-page installation setup sketch (Q8).
 
 <aside class="notice">
 <strong>Planning status.</strong> This is a proposed installation for supervisor review. Supervisor approval and questionnaire submission have not yet been recorded. Dimensions are provisional, and the concept visualisation is AI-generated, not a photograph of a completed artwork.
 </aside>
 
-## Latest documents
+## Documents from 11 December
 
 - [Download the updated Proposal V3 — Word, 10 pages](/CostOfSmile/uploads/media/Cost_of_Smile_Proposal_V3_Exhibition_Update.docx)
 - [Download the Q8 Installation Setup Sketch — PDF, 2 pages](/CostOfSmile/uploads/media/Cost_of_Smile_Q8_Installation_Setup_Revised.pdf)
@@ -57,7 +61,7 @@ The drawings show the plan, front and side elevations, audience movement, intera
   <figcaption>Q8 sketch, page 2: side elevation and installation requirements. The embedded AI concept image illustrates the artistic direction; it does not document a completed installation.</figcaption>
 </figure>
 
-## Next step
+## Next step as recorded on 11 December
 
 Seek the supervisor's confirmation of the proposed setup and revise if needed before submitting the GT exhibition questionnaire. Confirm the available long table's dimensions and continue testing the coating, sealed liquid module, white texture and replaceable interaction sample.
 

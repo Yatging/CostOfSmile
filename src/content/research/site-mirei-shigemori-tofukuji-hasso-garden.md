@@ -5,12 +5,12 @@ date: 2026-11-17
 category: Artwork
 creator: "Mirei Shigemori / Tōfuku-ji"
 year: "1939"
-external_url: https://renewal.tofukuji.jp/inquire/files/download/tofukuji_hojogarden.pdf
+external_url: https://tofukuji.jp/wordpress/wp-content/uploads/2023/08/tofukuji_hojogarden.pdf
 tags: [installation, consumption, body as project]
 draft: false
 ---
 
-> **Reference study / 研究参考。** The source link contains original photographs, artwork details or garden documentation: [Open illustrated primary source](https://renewal.tofukuji.jp/inquire/files/download/tofukuji_hojogarden.pdf). Source images are credited at their original sites; this page does not reproduce them without permission.
+> **Reference study / 研究参考。** The source link contains original photographs, artwork details or garden documentation: [Open illustrated primary source](https://tofukuji.jp/wordpress/wp-content/uploads/2023/08/tofukuji_hojogarden.pdf). Source images are credited at their original sites; this page does not reproduce them without permission.
 
 ## Artwork / site — 作品背景
 
@@ -30,7 +30,7 @@ The **Shigemori attribution applies to the Tōfuku-ji gardens**, not to Ryōan-j
 
 ## References (APA-style)
 
-Tōfuku-ji. (n.d.). *Tōfuku-ji's Hōjō “Hassō” Garden* [Official illustrated temple guide; gardens designed in 1939]. https://renewal.tofukuji.jp/inquire/files/download/tofukuji_hojogarden.pdf
+Tōfuku-ji. (n.d.). *Tōfuku-ji's Hōjō “Hassō” Garden* [Official illustrated temple guide; gardens designed in 1939]. https://tofukuji.jp/wordpress/wp-content/uploads/2023/08/tofukuji_hojogarden.pdf
 
 ## Project connections
 

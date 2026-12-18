@@ -10,7 +10,7 @@ draft: false
 ---
 
 <aside class="notice">
-<strong>Latest update — 11 December 2026.</strong> The proposal now includes the GT exhibition setup, questionnaire answers and installation drawings. <a href="/CostOfSmile/process/2026-12-11-exhibition-setup-update/">Read the update and download the latest Proposal and Q8 PDF.</a> The text below preserves the earlier concept-stage version.
+<strong>18 December 2026.</strong> <a href="/CostOfSmile/process/2026-12-18-landscape-review/">Read the review and download the current proposal.</a> This earlier concept text is retained with updated references.
 </aside>
 
 <aside class="notice">
@@ -66,7 +66,7 @@ This formal resemblance also suggests a further conceptual connection:
 
 **The movement of teeth resembles geological change, while aligners from different stages resemble strata that preserve a record of that change.**
 
-Landforms gradually develop over long periods. Teeth also move slowly through the combined effects of a treatment plan and daily aligner wear. Each aligner represents a brief, specific bodily state within this process.
+Landforms gradually develop over long periods. Teeth also move slowly through the combined effects of a treatment plan and daily aligner wear. Each aligner represents a planned stage. The actual positions of the teeth may differ.
 
 Originally designed as disposable tools for individual treatment stages, the aligners are kept after fulfilling their medical function, becoming a material archive of bodily change.
 
@@ -219,11 +219,11 @@ By cutting and reconfiguring everyday packaging to create miniature natural land
 
 **Sean Synnuck — *Monument to a Perfect Smile* (2023)**
 
-This work addresses the ideal body, the image of teeth and social expectations. It is closely connected to the aesthetic pressures and personal choices that my project seeks to explore further.
+I read the title as a question about who defines a perfect smile. It brings me back to the expectations that influenced my own decision to start treatment.
 
-[Royal College of Art graduate exhibition page](https://2023.rca.ac.uk/students/sean-synnuck/)
+[Artist’s photographs of the sculpture](https://www.seansynnuck.com/copy-of-13)
 
-The rock garden at Ryōan-ji and the Hōjō gardens at Tōfuku-ji designed by Mirei Shigemori also provide visual references for the dry landscape's spatial organisation, empty space and water patterns.
+The [rock garden at Ryōan-ji](https://kyoto.travel/en/destinations/ryoanji-temple/) informs the spacing of the mountains. The raked gravel in the south garden of [Tōfuku-ji](https://tofukuji.jp/wordpress/wp-content/uploads/2023/08/tofukuji_hojogarden.pdf), one of four gardens designed there by Mirei Shigemori, informs the water patterns.
 
 These works are not styles to imitate directly. Rather, they help me consider how to turn existing materials and experiences into an artistic expression with an aesthetic character of its own.
 
