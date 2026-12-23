@@ -7,7 +7,7 @@ const items = byNewest(publicOnly(await getCollection('process')));
 <CollectionPage title="Process / Timeline" eyebrow="01 / Evidence of effort" description="A dated record of research, experiments, decisions, revisions and meetings. The timeline keeps both visible outcomes and the work that led to them." collection="process" items={items} categoryField="type">
   <section class="timeline-overview">
     <div class="shell">
-      <div class="index-line"><span>Proposal version history</span><span>Sep–Dec 2026</span></div>
+      <div class="index-line"><span>Project milestones</span><span>Sep–Dec 2026</span></div>
       <ol class="milestone-list">
         <li><time datetime="2026-09-27">27 Sep 2026</time><a href={withBase('process/2026-09-27-proposal-v1-initial-concept-draft/')}>Proposal V1 completed</a></li>
         <li><time datetime="2026-10-07">07 Oct 2026</time><a href={withBase('process/2026-10-07-supervisor-follow-up/')}>Follow-up and supervisor communication</a></li>
@@ -18,6 +18,8 @@ const items = byNewest(publicOnly(await getCollection('process')));
         <li><time datetime="2026-11-17">17 Nov 2026</time><a href={withBase('process/2026-11-17-proposal-v3-wet-dry-orthodontic-landscape/')}>Proposal V3 and the paired landscapes</a></li>
         <li><time datetime="2026-12-11">11 Dec 2026</time><a href={withBase('process/2026-12-11-exhibition-setup-update/')}>Earlier exhibition layout</a></li>
         <li><time datetime="2026-12-18">18 Dec 2026</time><a href={withBase('process/2026-12-18-landscape-review/')}>Supervisor review and revised Proposal V3</a></li>
+        <li><time datetime="2026-12-21">21 Dec 2026</time><a href={withBase('process/2026-12-21-orthodontic-review/')}>Orthodontic review and a possible “reset”</a></li>
+        <li><time datetime="2026-12-23">23 Dec 2026</time><a href={withBase('process/2026-12-23-photographs-and-aligners/')}>Treatment photographs and projected aligner supply</a></li>
       </ol>
     </div>
   </section>
