@@ -1,7 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import CollectionPage from '../../components/CollectionPage.astro';
-import { byNewest, publicOnly } from '../../utils/site';
+import { byNewest, publicOnly, withBase } from '../../utils/site';
 const items = byNewest(publicOnly(await getCollection('experiments')));
 ---
-<CollectionPage title="Experiments" eyebrow="04 / Tests & failures" description="Spatial, material, digital and visual studies. Failed or paused experiments remain part of the archive because they explain how the work changes." collection="experiments" items={items} categoryField="status" />
+<CollectionPage title="Experiments" eyebrow="04 / Tests & failures" description="Spatial, material, digital and visual studies. Failed or paused experiments remain part of the archive because they explain how the work changes." collection="experiments" items={items} categoryField="status">
+  <div class="shell">
+    <a class="button" href={withBase('process/2026-12-23-five-photo-studies/')}>Compare the five photo studies ↗</a>
+  </div>
+</CollectionPage>

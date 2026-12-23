@@ -22,3 +22,5 @@ At the [18 December review](/CostOfSmile/process/2026-12-18-landscape-review/), 
 I am due to change to **set 43 on 24 December**. At the current pace of one set every ten days, I expect to have **at least 45 retired sets** by the time I start making the work. Each set contains an upper and a lower tray, giving me at least 90 individual pieces.
 
 The distinction matters for the [material inventory](/CostOfSmile/materials/used-aligners-and-packaging/). A pair only becomes available to build with once I finish wearing it.
+
+[Compare five installation studies and their making plans](/CostOfSmile/process/2026-12-23-five-photo-studies/)

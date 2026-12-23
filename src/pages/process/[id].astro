@@ -1,5 +1,6 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import PhotoStudies from '../../components/PhotoStudies.astro';
 import EntryPage from '../../components/EntryPage.astro';
 export async function getStaticPaths() {
   const entries = (await getCollection('process')).filter((entry) => !entry.data.draft);
@@ -9,4 +10,4 @@ interface Props { entry: CollectionEntry<'process'>; }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 ---
-<EntryPage title={entry.data.title} summary={entry.data.summary} date={entry.data.date} label={entry.data.type} collection="process" tags={entry.data.tags} cover={entry.data.cover} externalUrl={entry.data.external_url} videoUrl={entry.data.video_url} details={[["Stage", entry.data.stage]]}><Content /></EntryPage>
+{entry.id === '2026-12-23-five-photo-studies' ? <PhotoStudies entry={entry} /> : <EntryPage title={entry.data.title} summary={entry.data.summary} date={entry.data.date} label={entry.data.type} collection="process" tags={entry.data.tags} cover={entry.data.cover} externalUrl={entry.data.external_url} videoUrl={entry.data.video_url} details={[["Stage", entry.data.stage]]}><Content /></EntryPage>}

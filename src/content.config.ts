@@ -42,6 +42,7 @@ const experiments = defineCollection({
     date: z.coerce.date(),
     status: z.enum(['Planned', 'In progress', 'Complete', 'Failed', 'Iterating']),
     medium: z.string(),
+    cover_alt: z.string().optional(),
     gallery: z.array(z.string()).default([])
   })
 });

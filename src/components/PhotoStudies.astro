@@ -1,0 +1,79 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase, formatDate } from '../utils/site';
+interface Props { entry: CollectionEntry<'process'>; }
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const records = (await getCollection('experiments'))
+  .filter(item => !item.data.draft && item.id.startsWith('photo-study-'))
+  .sort((a,b) => a.id.localeCompare(b.id));
+const studies = await Promise.all(records.map(async (item, i) => ({
+  item, num: String(i + 1).padStart(2, '0'),
+  image: withBase((item.data.cover || '').replace(/^\/CostOfSmile\//, '')),
+  Body: (await render(item)).Content
+})));
+---
+<BaseLayout title={entry.data.title + ' — Cost of Smile'} description={entry.data.summary}>
+  <article class="review shell">
+    <header id="overview">
+      <div class="eyebrow">Process / {formatDate(entry.data.date)} / Planned experiments</div>
+      <h1>{entry.data.title}</h1>
+      <div class="intro"><Content /></div>
+    </header>
+    <nav class="strip" aria-label="Jump to a study">
+      {studies.map(({item, num, image}) => (
+        <a href={'#study-' + num}><img src={image} alt="" /><span>{item.data.title}</span></a>
+      ))}
+    </nav>
+    {studies.map(({item, num, image, Body}) => (
+      <section class="study" id={'study-' + num}>
+        <div class="illustration">
+          <a class="enlarge" href={image} target="_blank" rel="noopener noreferrer" aria-label={'Open full image for ' + item.data.title}>
+            <img loading="lazy" src={image} alt={item.data.cover_alt || item.data.title} />
+          </a>
+          <div class="caption"><span>Fig. {num} / AI concept</span><a href={image} target="_blank" rel="noopener noreferrer">Full size ↗</a></div>
+        </div>
+        <div class="notes">
+          <div class="eyebrow">{item.data.status} / Study {num}</div>
+          <h2>{item.data.title.replace(/^\d+\s*·\s*/, '')}</h2>
+          <p>{item.data.summary}</p>
+          <Body />
+          <div class="foot"><a href={withBase('experiments/' + item.id + '/')}>Study page ↗</a><a href="#overview">Back to five ↑</a></div>
+        </div>
+      </section>
+    ))}
+    <div class="entry-links">
+      <a class="button" href={withBase('materials/treatment-photos-and-progress-images/')}>Source photographs</a>
+      <a class="button secondary" href={withBase('experiments/')}>All experiments</a>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.review { padding: clamp(2rem,5vw,5rem) 0; }
+#overview, .study { scroll-margin-top: 8rem; }
+h1 { max-width: 19ch; font-size: clamp(2.7rem,6.2vw,5.3rem); line-height: 1; margin: .9rem 0 1.3rem; letter-spacing: -.058em; }
+.intro { max-width: 54rem; }
+.intro :global(p) { margin-bottom: .65rem; }
+.strip { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 1rem; margin: 2rem 0 3rem; }
+.strip a { text-decoration: none; font-size: .86rem; line-height: 1.35; font-weight: 580; }
+.strip img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: .55rem; margin-bottom: .7rem; }
+.strip a:hover, .foot a:hover { color: var(--accent-strong); text-decoration: underline; }
+.study { border-top: 1px solid var(--line); padding: clamp(2rem,4vw,3.5rem) 0; display: grid; grid-template-columns: 1.37fr 1fr; gap: clamp(1.5rem,4vw,4.5rem); align-items: start; }
+.illustration { position: sticky; top: 7.8rem; }
+.enlarge { cursor: zoom-in; display: block; }
+.enlarge img { width: 100%; border-radius: .85rem; }
+.caption, .foot { display:flex; justify-content:space-between; align-items:center; gap:.8rem; flex-wrap: wrap; font: .76rem/1.5 var(--mono); margin-top: .85rem; color: #47534c; }
+.foot { margin-top: 1.5rem; }
+.notes h2 { font-size: clamp(1.8rem,3.3vw,2.7rem); letter-spacing: -.04em; line-height: 1.08; margin: .65rem 0 1rem; }
+.notes :global(.study-return) { display: none; }
+@media(max-width: 900px) {
+ .study { grid-template-columns: 1fr; }
+ .illustration { position: static; }
+ .strip { gap: .75rem; grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media(max-width: 560px) {
+ .strip { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .strip a { font-size: .82rem; }
+}
+</style>

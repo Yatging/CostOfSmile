@@ -166,3 +166,14 @@ h1 { margin-bottom: 1.4rem; font-size: clamp(3.7rem, 10vw, 9rem); line-height: .
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
+/* Bilingual working notes for the photographic studies */
+.photo-method { margin: .7rem 0; padding: 0 1rem; border: 1px solid var(--line); border-radius: .8rem; background: var(--surface); font-size: .97rem; }
+.photo-method[lang="zh-Hans"] { line-height: 1.8; }
+.photo-method summary { cursor: pointer; padding: .95rem 0; font-weight: 600; color: #195d54; }
+.photo-method summary::marker { color: var(--accent-strong); }
+.photo-method[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 1rem; }
+.photo-method ol { margin: 0 0 1.2rem; padding-left: 1.45rem; }
+.photo-method ol li { margin-bottom: .8rem; padding-left: .25rem; }
+.photo-method li::marker { color: var(--accent-strong); font-weight: 600; }
+.photo-method p { margin-bottom: .95rem; }
+.study-return { font-size: .93rem; }

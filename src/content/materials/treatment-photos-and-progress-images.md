@@ -37,3 +37,5 @@ I received these records on 23 December 2026. Each row in the first two screensh
 The clinic groups the images by visit. The [used aligners](/CostOfSmile/materials/used-aligners-and-packaging/) divide the same period into much shorter intervals. For the first visual test, I plan to trace one arch across all five visits and compare the resulting outlines with the ridges of the model. The role of the photographs in the final installation remains open.
 
 [Read the 23 December process entry](/CostOfSmile/process/2026-12-23-photographs-and-aligners/)
+
+[Compare five installation studies and their making plans](/CostOfSmile/process/2026-12-23-five-photo-studies/)
